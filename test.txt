@@ -1,0 +1,15 @@
+Try the following training steps for a quick test:
+1. initialise network. 
+2. Test network on Training set, then test network on Test set.  Record PGC
+3. train for 50 epochs, Learning rate=0.02. 
+4. Test network on Training set, then test network on Test set.  Record PGC
+5. next, train for 500 epochs, Learning rate=0.004
+6. Test network on Training set, then test network on Test set.  Record PGC
+
+Is the network able to learn?
+
+7. save weights using another name for the weights (e.g. weights_mytest.txt)
+8. reinitialise the network.
+9. Test network on Training set, then test network on Test set.  Record PGC
+10. load the weights saved previously.
+11. Test network on Training set, then test network on Test set.  Record PGC
